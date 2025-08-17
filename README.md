@@ -2,9 +2,7 @@
 ---Plants vs. Zombies---
 
 ====== Info =====
-OOP2 Project  ||  Authors:       Shachar Ben Senyor  ||  ID: 211748470
-                                 Roi Mazon           ||  ID: 211845045
-                                 Amnon Yaakov        ||  ID: 316158328
+OOP2 Project  ||  Authors: Amnon Yaakov
 
 ====== Description ======
 A C++ implementation of Plants vs. Zombies game using SFML 2.6 for graphics, audio, and input handling.
