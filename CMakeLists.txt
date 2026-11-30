@@ -7,8 +7,8 @@ include(cmake/CompilerSettings.cmake)
 
 add_executable(${CMAKE_PROJECT_NAME} WIN32)
 
-target_compile_options(${CMAKE_PROJECT_NAME} PRIVATE $<$<CONFIG:DEBUG>:-fsanitize=address>)
 if (NOT MSVC)
+    target_compile_options(${CMAKE_PROJECT_NAME} PRIVATE $<$<CONFIG:DEBUG>:-fsanitize=address>)
     target_link_options(${CMAKE_PROJECT_NAME} PRIVATE $<$<CONFIG:DEBUG>:-fsanitize=address>)
 endif()
 
@@ -18,7 +18,10 @@ add_subdirectory(resources)
 
 include(cmake/Zip.cmake)
 
-set(SFML_LOCATION "C:/SFML/SFML-2.6.1")
+set(SFML_LOCATION "" CACHE PATH "SFML 2.6.1 installation directory")
+if(NOT SFML_LOCATION)
+    message(FATAL_ERROR "Set SFML_LOCATION to the SFML installation directory.")
+endif()
 set(SFML_DIR "${SFML_LOCATION}/lib/cmake/SFML")
 
 find_package(SFML 2.6 COMPONENTS graphics audio window system REQUIRED)

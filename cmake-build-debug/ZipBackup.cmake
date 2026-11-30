@@ -1,5 +1,0 @@
-string (TIMESTAMP MY_TIMESTAMP "%Y-%m-%d-%H-%M-%S")
-execute_process (COMMAND C:/Program Files/JetBrains/CLion 2024.2.2/bin/cmake/win/x64/bin/cmake.exe --build "C:/Users/Amnon/Downloads/oop2_project-Roi_Mazon-Amnon_Yaakov-Shachar_Ben_Senior/cmake-build-debug" --target package_source)
-execute_process (COMMAND C:/Program Files/JetBrains/CLion 2024.2.2/bin/cmake/win/x64/bin/cmake.exe -E copy "C:/Users/Amnon/Downloads/oop2_project-Roi_Mazon-Amnon_Yaakov-Shachar_Ben_Senior/cmake-build-debug/oop2_project-Roi_Mazon-Amnon_Yaakov-Shachar_Ben_Senior.zip" "C:/Users/Amnon/Downloads/oop2_project-Roi_Mazon-Amnon_Yaakov-Shachar_Ben_Senior-${MY_TIMESTAMP}.zip")
-execute_process (COMMAND C:/Program Files/JetBrains/CLion 2024.2.2/bin/cmake/win/x64/bin/cmake.exe -E echo "")
-execute_process (COMMAND C:/Program Files/JetBrains/CLion 2024.2.2/bin/cmake/win/x64/bin/cmake.exe -E echo "***" C:/Users/Amnon/Downloads/oop2_project-Roi_Mazon-Amnon_Yaakov-Shachar_Ben_Senior-${MY_TIMESTAMP}.zip "file created ***")
